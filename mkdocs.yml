@@ -1,0 +1,7 @@
+site_name : Site de Doc Cpgeom
+theme :
+  name : readthedocs
+
+nav :
+- 'Accueil' : 'index.md'
+- 'Initiation GIT' : 'git.md'
